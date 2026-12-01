@@ -1,0 +1,14 @@
+{
+ "raw_rows": 541909,
+ "after_dedup": 536641,
+ "descriptions_restored": 1342,
+ "dropped_price_le_0": 2512,
+ "non_product_lines": 2893,
+ "clean_rows": 531236,
+ "missing_customer_rows": 131580,
+ "period": [
+  "2010-12-01 08:26:00",
+  "2011-12-09 12:50:00"
+ ],
+ "rfm_customers": 4334
+}
