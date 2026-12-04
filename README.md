@@ -7,6 +7,20 @@ A portfolio project on the public UCI Online Retail dataset: a UK online gift sh
 
 ![Overview](full_year/images/01_title.jpg)
 
+## Power BI dashboard
+
+![Power BI dashboard](powerbi/images/01_dashboard.png)
+
+Full-year view of 531,236 clean order lines (December 2010 – December 2011).
+
+- **£10.2M revenue**, **19,773 orders**, **4,334 customers**, 65.3% repeat customers, 4.6% returns.
+- A market slicer switches every KPI and chart between all markets, the UK and international customers.
+- Customer segments (RFM) cover customers with an ID across all markets.
+
+![How the data was cleaned](powerbi/images/02_how_the_data_was_cleaned.png)
+
+**File:** [`powerbi/OnlineRetail.pbix`](powerbi/OnlineRetail.pbix). Open the `.pbix` in the free [Power BI Desktop](https://powerbi.microsoft.com/desktop/); the data is stored inside the file, so no setup is needed. Page 2 lists every cleaning decision.
+
 ## Part 1 — Full-year analysis
 
 ### Headline results
